@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game-container">
+    <h1>Tetris</h1>
+    <p class="score">Score: <span id="score">0</span></p>
+    <div class="canvas-wrapper">
+      <canvas id="game-canvas" width="300" height="600"></canvas>
+      <div id="paused" class="overlay hidden">
+        <p>Paused</p>
+        <p class="overlay-hint">Press P to resume</p>
+        <button id="reset-btn" type="button">Reset</button>
+      </div>
+      <div id="game-over" class="overlay hidden">
+        <p>Game Over</p>
+        <p class="overlay-hint">Press Enter to restart</p>
+      </div>
+    </div>
+    <p class="controls">
+      Move: Arrow keys or WASD &nbsp;|&nbsp; Rotate: Up / W &nbsp;|&nbsp; Pause: P &nbsp;|&nbsp; Reset (while paused): R or button &nbsp;|&nbsp; Restart: Enter
+    </p>
+  </main>
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
